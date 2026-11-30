@@ -24,10 +24,10 @@ function getMonthName(number) {
     } else if (number === 12) {
         return "December";
     } else {
-        return "Invalid month";
+        return "Invalid Month";
     }
 }
 
-module.exports = getmonthName;
-console.log(getMonthname(5));
-console.log(getMonthname(15));
+module.exports = getMonthName;
+console.log(getMonthName(5));
+console.log(getMonthName(15));
